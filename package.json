@@ -1,0 +1,17 @@
+{
+  "name": "ai-image-store",
+  "version": "1.0.0",
+  "description": "Static AI Image Store frontend + serverless API",
+  "private": true,
+  "scripts": {
+    "build": "echo \"no build step for static site\"",
+    "start": "npx serve public -s -l 3000",
+    "dev": "node dev-server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}
